@@ -1,0 +1,33 @@
+{
+  "name": "eshop",
+  "version": "1.0.0",
+  "description": "An online e-commerce app.",
+  "keywords": [
+    "node.js"
+  ],
+  "homepage": "https://github.com/Saimoom-Islam-Rifat/eShop#readme",
+  "bugs": {
+    "url": "https://github.com/Saimoom-Islam-Rifat/eShop/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saimoom-Islam-Rifat/eShop.git"
+  },
+  "license": "MIT",
+  "author": "Saimoom Islam Rifat",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "node --watch --watch-preserve-output server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.1.1",
+    "mongoose": "^9.3.3"
+  }
+}
