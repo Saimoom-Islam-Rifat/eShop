@@ -1,0 +1,10 @@
+import { User } from "../database/models/User.js";
+
+export const findUserByEmail = async (email) => {
+  return await User.findOne({ email });
+};
+
+export const createUser = async (userData) => {
+  const user = new User(userData);
+  return await user.save();
+};
